@@ -128,9 +128,12 @@
     @apply font-sans;
   }
   h1 {
-    @apply text-5xl;
+    @apply text-5xl font-heading;
   }
-  h2 {
-    @apply text-lg;
+  svg {
+    @apply inline;
+  }
+  p {
+    @apply leading-7;
   }
 }
