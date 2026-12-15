@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={cn("font-sans", raleway.variable, montserratHeading.variable)}>
+    <html lang="en" className={cn(raleway.variable, montserratHeading.variable)}>
       <body>{children}</body>
     </html>
   );
