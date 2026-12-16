@@ -4,11 +4,12 @@ import Image from "next/image";
 
 export function Header() {
   return (
-    <div className="bg-neutral-50">
-      <div className="max-w-7xl m-auto pt-7 pd-7">
-        <div className="flex border-2 p-2 gap-2">
-          <div className="border-2 flex-3">
-            <h1 className="mb-4 font-bold">Sovelluskehityksen ratkaisut</h1>
+    <div className="text-white bg-neutral-800">
+      <div className="max-w-7xl m-auto p-4 sm:p-8 lg:py-20">
+        <div className="flex flex-col lg:flex-row gap-4">
+          <div className="lg:flex-3">
+            <h1 className="mb-4 font-bold sm:text-5xl">Jere Länsipii</h1>
+            <h2 className="mb-4 font-medium">Edistynyttä frontti- ja käyttöliittymäosaamista</h2>
             <p className="mb-4 text-[20px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
               incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
@@ -17,9 +18,7 @@ export function Header() {
             <Button className="text-base p-5 cursor-pointer mb-4" variant="outline" size="lg">
               PALKKAA MINUT
             </Button>
-            <p>
-              <b>Nämä madaltavat palkkauksen kynnystä:</b>
-            </p>
+            <p className="font-medium">Nämä madaltavat palkkauksen kynnystä:</p>
             <p>
               <Euro /> Palkkatuki 50% (enintään 1260 € / kk) max. 10kk.
             </p>
@@ -32,14 +31,8 @@ export function Header() {
               etänä.
             </p>
           </div>
-          <div className="border-2 flex-2">
-            <Image
-              className="justify-self-center"
-              src={"/globe.svg"}
-              alt="Placeholder image"
-              width={160}
-              height={160}
-            />
+          <div className="justify-items-center content-center lg:flex-2">
+            <Image src={"/globe.svg"} alt="Placeholder image" width={350} height={350} />
           </div>
         </div>
       </div>
