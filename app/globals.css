@@ -122,9 +122,21 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-red-500 text-foreground;
   }
   html {
     @apply font-sans;
+  }
+  h1 {
+    @apply text-4xl font-heading;
+  }
+  h2 {
+    @apply text-2xl font-heading;
+  }
+  svg {
+    @apply inline;
+  }
+  p {
+    @apply leading-7;
   }
 }
