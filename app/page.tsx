@@ -1,3 +1,4 @@
+import { About } from "./about";
 import { Header } from "./header";
 import { Skills } from "./skills";
 
@@ -6,6 +7,7 @@ export default function Home() {
     <main>
       <Header />
       <Skills />
+      <About />
     </main>
   );
 }
