@@ -1,7 +1,11 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Euro } from "lucide-react";
 
-export function SkillItem() {
+interface SkillItemProps {
+  skill: string;
+}
+
+export function SkillItem({ skill }: SkillItemProps) {
   return (
     <Card className="rounded-md bg-neutral-700 text-white">
       <CardContent className="p-4">
@@ -11,9 +15,9 @@ export function SkillItem() {
               <Euro className="h-8 w-8 text-blue-400" />
             </div>
           </div>
-          <h2 className="ml-2 text-left">Frontend-koodaus</h2>
+          <h2 className="ml-2">{skill}</h2>
         </div>
-        <p className="text-white mb-4 text-base text-left">
+        <p className="text-white mb-4 text-base">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
           ut labore et dolore magna aliqua.
         </p>
