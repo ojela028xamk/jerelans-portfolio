@@ -8,7 +8,7 @@ export function Header() {
       <div className="max-w-7xl m-auto p-4 sm:p-8 lg:py-20">
         <div className="flex flex-col lg:flex-row gap-4">
           <div className="lg:flex-3">
-            <h1 className="mb-4 font-bold sm:text-5xl">Jere Länsipii</h1>
+            <h1 className="mb-4 font-bold">Jere Länsipii</h1>
             <h2 className="mb-4 font-medium">Edistynyttä frontti- ja käyttöliittymäosaamista</h2>
             <p className="mb-4 text-[20px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
